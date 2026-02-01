@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo, Archivo_Black } from "next/font/google";
 import "./globals.css";
+import { Footer } from "@/components/footer";
 
 const archivo = Archivo({
   variable: "--font-archivo",
@@ -29,6 +30,7 @@ export default function RootLayout({
         className={`${archivo.variable} ${archivoBlack.variable} antialiased bg-black text-white`}
       >
         {children}
+        <Footer />
       </body>
     </html>
   );

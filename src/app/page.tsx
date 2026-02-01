@@ -1,3 +1,8 @@
+import { Header } from "@/components/header";
+import { Hero } from "@/components/hero";
+import { Highlights } from "@/components/highlights";
+import { MatchAnalyzer } from "@/components/match-analyzer";
+import { Motivation } from "@/components/motivation";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -7,13 +12,12 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center p-8 bg-black text-white selection:bg-primary selection:text-black">
-      <h1 className="text-6xl md:text-9xl font-heading font-black tracking-tighter text-center uppercase">
-        Poyraz
-        <span className="block text-primary text-2xl md:text-4xl mt-4 font-sans font-bold tracking-normal">
-          The Future of Football
-        </span>
-      </h1>
+    <main className="bg-black min-h-screen selection:bg-primary selection:text-black">
+      <Header />
+      <Hero />
+      <Motivation />
+      <Highlights />
+      <MatchAnalyzer />
     </main>
   );
 }
